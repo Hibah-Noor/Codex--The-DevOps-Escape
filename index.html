@@ -1,0 +1,615 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeX - The DevOps Escape</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="page-background">
+        <img src="Assets/Background of home page.jpeg" alt="">
+    </div>
+
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#home" class="brand">
+            <img src="CodeX logo.png" alt="CodeX Logo">
+            <span>CodeX</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#learn">Learn</a></li>
+                <li><a href="#aboutus">About Us</a></li>
+                <li><a href="#help">Help</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- SECTION 1: HERO -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-tag">
+                    WELCOME TO THE FUTURE OF LEARNING
+                </p>
+
+                <h1>
+                    Escape the Ordinary.
+                    <span>Master DevOps.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Enter a world where technology meets adventure.
+                    Explore DevOps, complete missions and discover
+                    what you can achieve.
+                </p>
+
+                <a href="#cora-journey" class="explore-btn">
+                    Explore The Journey
+                    <span>→</span>
+                </a>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>06</strong>
+                        <span>Learning Rooms</span>
+                    </div>
+
+                    <div>
+                        <strong>01</strong>
+                        <span>Epic Journey</span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>Possibilities</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-decoration hero-circle-one"></div>
+            <div class="hero-decoration hero-circle-two"></div>
+
+            <a href="#cora-journey" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div>↓</div>
+            </a>
+
+        </section>
+
+
+        <!-- SECTION 2: CORA'S INTERACTIVE JOURNEY -->
+        <section class="cora-section" id="cora-journey">
+
+            <div class="section-heading">
+
+                <p class="section-tag">MEET YOUR GUIDE</p>
+
+                <h2>
+                    Your Journey Starts <span>Here.</span>
+                </h2>
+
+                <p>
+                    Meet CORA, your friendly guide to the world of DevOps.
+                </p>
+
+            </div>
+
+
+            <div class="guide-layout">
+
+                <!-- STICKY CORA PANEL -->
+                <div class="guide-visual">
+
+                    <div class="guide-label">
+                        <span class="status-dot"></span>
+                        CORA IS YOUR GUIDE
+                    </div>
+
+                    <div class="cora-track">
+
+                        <div class="cora-glow"></div>
+
+                        <img
+                            src="Assets/Cora AI assestant.png"
+                            alt="CORA - CodeX AI Guide"
+                            class="cora-character"
+                            id="coraCharacter"
+                        >
+
+                    </div>
+
+                    <div class="cora-name">
+                        <h3>CORA</h3>
+                        <p>CodeX Official Guide</p>
+                    </div>
+
+                    <div class="guide-progress">
+
+                        <div class="progress-top">
+                            <span>YOUR INTRODUCTION</span>
+                            <span id="progressNumber">01 / 04</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SCROLLING STEPS -->
+                <div class="guide-steps">
+
+                    <article
+                        class="guide-step active"
+                        data-step="0"
+                        data-title="Welcome to CodeX!"
+                        data-description="Hey there! I'm CORA, your guide. Together, we'll explore the exciting world of DevOps. Are you ready for an adventure?"
+                    >
+
+                        <span class="step-number">01</span>
+
+                        <p class="step-tag">LET'S BEGIN</p>
+
+                        <h3>
+                            Welcome to <span>CodeX!</span>
+                        </h3>
+
+                        <p>
+                            Hey there! I'm CORA, your guide.
+                            Together, we'll explore the exciting world
+                            of DevOps. Are you ready for an adventure?
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="guide-step"
+                        data-step="1"
+                        data-title="Discover DevOps"
+                        data-description="DevOps brings development and operations together. You'll discover how modern technology teams build, test and deliver software."
+                    >
+
+                        <span class="step-number">02</span>
+
+                        <p class="step-tag">DISCOVER SOMETHING NEW</p>
+
+                        <h3>
+                            Discover <span>DevOps.</span>
+                        </h3>
+
+                        <p>
+                            DevOps brings development and operations
+                            together. You'll discover how modern
+                            technology teams build, test and deliver
+                            software.
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="guide-step"
+                        data-step="2"
+                        data-title="Explore the Learning Rooms"
+                        data-description="From Linux to Kubernetes, six learning rooms are waiting for you. Each room introduces a new technology and a new challenge."
+                    >
+
+                        <span class="step-number">03</span>
+
+                        <p class="step-tag">EXPLORE THE UNIVERSE</p>
+
+                        <h3>
+                            Six Rooms. <span>New Challenges.</span>
+                        </h3>
+
+                        <p>
+                            From Linux to Kubernetes, six learning
+                            rooms are waiting for you. Each room
+                            introduces a new technology and a
+                            new challenge.
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="guide-step"
+                        data-step="3"
+                        data-title="Your Adventure Begins"
+                        data-description="Learn new concepts, solve challenges and track your progress. Your DevOps adventure starts right here!"
+                    >
+
+                        <span class="step-number">04</span>
+
+                        <p class="step-tag">YOUR NEXT CHAPTER</p>
+
+                        <h3>
+                            Your Adventure <span>Begins!</span>
+                        </h3>
+
+                        <p>
+                            Learn new concepts, solve challenges
+                            and track your progress. Your DevOps
+                            adventure starts right here!
+                        </p>
+
+                        <a href="#learn" class="step-button">
+                            Start Exploring →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 3: LEARNING UNIVERSE -->
+        <!-- NAVBAR LEARN BUTTON CONNECTED HERE -->
+        <section class="rooms-section" id="learn">
+
+            <div class="section-heading">
+
+                <p class="section-tag">YOUR LEARNING UNIVERSE</p>
+
+                <h2>
+                    Explore the <span>Rooms.</span>
+                </h2>
+
+                <p>
+                    Six technologies. Six opportunities to learn something new.
+                </p>
+
+            </div>
+
+
+            <div class="rooms-grid">
+
+                <div class="room-card">
+                    <div class="room-icon">⌘</div>
+                    <span class="room-number">ROOM 01</span>
+                    <h3>Linux Lab</h3>
+                    <p>
+                        Discover the command line and explore the Linux environment.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+
+                <div class="room-card">
+                    <div class="room-icon">⑂</div>
+                    <span class="room-number">ROOM 02</span>
+                    <h3>Git & GitHub</h3>
+                    <p>
+                        Understand version control and learn how developers collaborate.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+
+                <div class="room-card">
+                    <div class="room-icon">{ }</div>
+                    <span class="room-number">ROOM 03</span>
+                    <h3>YAML</h3>
+                    <p>
+                        Explore structured configuration files and their syntax.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+
+                <div class="room-card">
+                    <div class="room-icon">⚙</div>
+                    <span class="room-number">ROOM 04</span>
+                    <h3>Jenkins</h3>
+                    <p>
+                        Discover automation and the world of CI/CD pipelines.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+
+                <div class="room-card">
+                    <div class="room-icon">▣</div>
+                    <span class="room-number">ROOM 05</span>
+                    <h3>Docker</h3>
+                    <p>
+                        Learn about containers and how applications are packaged.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+
+                <div class="room-card">
+                    <div class="room-icon">☸</div>
+                    <span class="room-number">ROOM 06</span>
+                    <h3>Kubernetes</h3>
+                    <p>
+                        Explore container orchestration and application management.
+                    </p>
+                    <span class="room-status">COMING IN YOUR JOURNEY</span>
+                </div>
+
+            </div>
+
+
+            <div class="rooms-footer">
+                <p>Every room has something new to teach you.</p>
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 4: HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading">
+
+                <p class="section-tag">YOUR PATH TO PROGRESS</p>
+
+                <h2>
+                    Learn Through <span>Adventure.</span>
+                </h2>
+
+                <p>
+                    Every step brings you closer to understanding DevOps.
+                </p>
+
+            </div>
+
+
+            <div class="how-grid">
+
+                <div class="how-card">
+                    <span>01</span>
+                    <div class="how-icon">📖</div>
+                    <h3>Learn</h3>
+                    <p>
+                        Understand concepts through simple explanations.
+                    </p>
+                </div>
+
+
+                <div class="how-card">
+                    <span>02</span>
+                    <div class="how-icon">🧩</div>
+                    <h3>Challenge</h3>
+                    <p>
+                        Test your knowledge through interactive activities.
+                    </p>
+                </div>
+
+
+                <div class="how-card">
+                    <span>03</span>
+                    <div class="how-icon">🏆</div>
+                    <h3>Progress</h3>
+                    <p>
+                        Complete missions and celebrate your achievements.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 5: ABOUT CODEX -->
+        <!-- NAVBAR ABOUT US BUTTON CONNECTED HERE -->
+        <section class="about-section" id="aboutus">
+
+            <div class="about-container">
+
+                <div class="about-heading">
+
+                    <p class="section-tag">THE STORY BEHIND CODEX</p>
+
+                    <h2>
+                        About <span>CodeX</span>
+                    </h2>
+
+                    <p>
+                        More than just a game. A journey into DevOps.
+                    </p>
+
+                </div>
+
+
+                <div class="creator-card">
+
+                    <div class="creator-avatar">
+                        <span><img src="Assets/hibah.jpeg" alt="Hibah" class="creator-image"></span>
+                    </div>
+
+                    <div class="creator-info">
+
+                        <p class="creator-label">CREATED BY</p>
+
+                        <h3>Hibah Noor</h3>
+
+                        <p>Student Developer & CodeX Creator</p>
+
+                        <div class="creator-badge">
+                            ✦ Young Developer
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-description">
+
+                    <h3>What is CodeX?</h3>
+
+                    <p>
+                        CodeX - The DevOps Escape is an educational
+                        game designed to make learning DevOps concepts
+                        exciting, interactive and enjoyable. Explore
+                        technologies, solve challenges and test your
+                        technical knowledge through an adventurous
+                        learning experience.
+                    </p>
+
+                </div>
+
+
+                <div class="about-cards">
+
+                    <div class="about-card">
+                        <div class="about-icon">🎯</div>
+                        <h3>Our Purpose</h3>
+                        <p>
+                            Make DevOps learning easier and more
+                            interesting through interactive experiences.
+                        </p>
+                    </div>
+
+
+                    <div class="about-card">
+                        <div class="about-icon">📚</div>
+                        <h3>What You Learn</h3>
+                        <p>
+                            Explore Linux, Git, YAML, Jenkins,
+                            Docker and Kubernetes.
+                        </p>
+                    </div>
+
+
+                    <div class="about-card">
+                        <div class="about-icon">🏆</div>
+                        <h3>Our Mission</h3>
+                        <p>
+                            Learn new skills, solve challenges
+                            and build confidence in DevOps.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="about-mission">
+
+                    <h2>Learn. Explore. Achieve.</h2>
+
+                    <p>
+                        Your DevOps adventure starts with CodeX.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 6: HELP -->
+        <!-- NAVBAR HELP BUTTON CONNECTED HERE -->
+        <section class="help-section" id="help">
+
+            <div class="section-heading">
+
+                <p class="section-tag">WE ARE HERE TO GUIDE YOU</p>
+
+                <h2>
+                    Need Some <span>Help?</span>
+                </h2>
+
+                <p>
+                    New to CodeX? Here's how to begin your journey.
+                </p>
+
+            </div>
+
+
+            <div class="how-grid">
+
+                <div class="how-card">
+                    <div class="how-icon">🚀</div>
+                    <h3>Getting Started</h3>
+                    <p>
+                        Start with CORA's introduction and discover
+                        what CodeX has prepared for you.
+                    </p>
+                </div>
+
+
+                <div class="how-card">
+                    <div class="how-icon">📚</div>
+                    <h3>Learning Rooms</h3>
+                    <p>
+                        Visit the learning section to explore
+                        the six DevOps technology rooms.
+                    </p>
+                </div>
+
+
+                <div class="how-card">
+                    <div class="how-icon">💡</div>
+                    <h3>Learn at Your Pace</h3>
+                    <p>
+                        Take your time, understand each concept
+                        and enjoy your learning journey.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <a href="#home" class="footer-brand">
+                CodeX
+            </a>
+
+            <p>THE DEVOPS ESCAPE</p>
+
+            <span>Learn. Explore. Achieve.</span>
+
+            <p class="copyright">
+                © 2026 CodeX. Created with curiosity.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
